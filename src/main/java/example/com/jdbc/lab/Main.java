@@ -20,5 +20,5 @@ public class Main {
 			logger.severe("Ошибка при обработке главного меню: " + e.getMessage());
 		}
 		ConnectionManager.closeConnection();
-	}
+	} //some super important comments
 }
